@@ -1,5 +1,5 @@
 <?php
-/* Template Name: Default
+/* Template Name: Default Content
 */
 
 ?>
