@@ -19,8 +19,9 @@
     </div>
 </header>
 
-<section class="row container-fluid">
+<section class="row container-fluid my-3">
     <div class="col-lg-2">
+        <?php get_search_form(); ?>
         <?php if(is_active_sidebar('page-sidebar')): ?>
             <?php dynamic_sidebar('page-sidebar'); ?>
         <?php endif; ?>
