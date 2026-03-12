@@ -23,4 +23,6 @@
 
         </div>
     </div>
+    <hr>
+    <p class="text-center">This is from section archive</p>
 <?php endwhile; else: endif; ?>

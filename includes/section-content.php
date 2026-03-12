@@ -2,5 +2,5 @@
 	<?php the_content(); ?>
 
 	<hr>
-	This is from section content
+	<p class="text-center">This is from section content</p>
 <?php endwhile; else: endif; ?>

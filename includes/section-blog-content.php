@@ -46,4 +46,6 @@
 		'link_before' => '<span>',
 		'link_after'  => '</span>',
 ]); ?>
+<hr>
+<p class="text-center">This is from section blog content</p>
 
