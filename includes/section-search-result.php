@@ -16,8 +16,6 @@
 
 			</div>
 
-
-
 			<div class="blog-content">
 				<div class="text-sm-start">
 					<?php the_excerpt(); ?>
@@ -38,7 +36,6 @@
 					endif;
 					?>
 				</span>
-
 
 				<p class="small">Categories:
 					<?php foreach(get_the_category() as $cat): ?>

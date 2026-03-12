@@ -36,8 +36,31 @@ function my_sidebars() {
 	));
 }
 
+function my_first_post_type() {
+	register_post_type('cars', [
+		'labels' => [
+			'name' => 'Cars',
+			'singular_name' => 'Car',
+		],
+		'public' => true,
+		'has_archive' => true,
+		'supports' => array('title', 'editor', 'thumbnail'),
+		'rewrite' => array('slug' => 'our-cars'),
+		'menu_icon' => 'dashicons-car',
+	]);
+}
 
-add_action('widgets_init', 'my_sidebars');
+function my_taxonomy() {
+	register_taxonomy('car_brands', 'cars', [
+		'labels' => [
+			'name' => 'Car Brands',
+			'singular_name' => 'Car Brand',
+		],
+		'public' => true,
+		'hierarchical' => true,
+	]);
+}
+
 
 add_theme_support('widgets');
 add_theme_support('menus');
@@ -46,6 +69,9 @@ add_theme_support('post-thumbnails');
 
 add_action('wp_enqueue_scripts', 'load_css');
 add_action('wp_enqueue_scripts', 'load_js');
+add_action('widgets_init', 'my_sidebars');
+add_action('init', 'my_first_post_type');
+add_action('init', 'my_taxonomy');
 
 register_nav_menus(array(
 		'top-menu' => 'Top Menu Location',
