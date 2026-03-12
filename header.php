@@ -19,3 +19,15 @@
     </div>
 </header>
 
+<section class="row container-fluid">
+    <div class="col-lg-2">
+        <?php if(is_active_sidebar('page-sidebar')): ?>
+            <?php dynamic_sidebar('page-sidebar'); ?>
+        <?php endif; ?>
+
+    </div>
+
+    <div class="col-lg-9">
+
+
+

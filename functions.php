@@ -14,8 +14,35 @@ function load_js(): void {
     wp_enqueue_script('bootstrap');
 }
 
+function my_sidebars() {
+	register_sidebar(array(
+		'name' => 'Page Sidebar',
+		'id' => 'page-sidebar',
+		'description' => 'Main sidebar for the site',
+		'before_widget' => '<div class="widget">',
+		'after_widget' => '</div>',
+		'before_title' => '<h4 class="widget-title">',
+		'after_title' => '</h4>',
+	));
+
+	register_sidebar(array(
+		'name' => 'Blog Sidebar',
+		'id' => 'blog-sidebar',
+		'description' => 'Blog sidebar for the site',
+		'before_widget' => '<div class="widget">',
+		'after_widget' => '</div>',
+		'before_title' => '<h4 class="widget-title">',
+		'after_title' => '</h4>',
+	));
+}
+
+
+add_action('widgets_init', 'my_sidebars');
+
+add_theme_support('widgets');
 add_theme_support('menus');
 add_theme_support('post-thumbnails');
+
 
 add_action('wp_enqueue_scripts', 'load_css');
 add_action('wp_enqueue_scripts', 'load_js');

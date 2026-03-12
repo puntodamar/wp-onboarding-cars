@@ -8,6 +8,22 @@ header {
     padding: 2rem 0;
 }
 
+.menu  li {
+    list-style-type: none;
+    text-decoration: none;
+}
+.menu  li > a {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    color: white;
+    text-decoration: none;
+}
+
+.menu  li > a:hover {
+    color: darkblue;
+}
+
+
 header .top-bar {
     list-style: none;
     margin: 0;
@@ -68,8 +84,8 @@ header .top-bar li .sub-menu a {
     text-decoration: none;
 }
 
-header .top-bar li .sub-menu a:hover {
-    color: black;
+header .top-bar li a:hover {
+    color: darkblue;
 }
 
 header .top-bar > .menu-item-has-children:hover > .sub-menu {
