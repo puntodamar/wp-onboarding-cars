@@ -44,7 +44,7 @@ function my_first_post_type() {
 		],
 		'public' => true,
 		'has_archive' => true,
-		'supports' => array('title', 'editor', 'thumbnail'),
+		'supports' => array('title', 'editor', 'thumbnail', 'custom-fields'),
 		'rewrite' => array('slug' => 'our-cars'),
 		'menu_icon' => 'dashicons-car',
 	]);
@@ -82,5 +82,4 @@ register_nav_menus(array(
 
 add_image_size('blog-large', 800, 400, true );
 add_image_size('blog-small', 300, 200, true );
-
 

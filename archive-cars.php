@@ -27,5 +27,5 @@
 
 		</div>
 	</section>
-	A
+
 <?php get_footer(); ?>

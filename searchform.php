@@ -1,4 +1,4 @@
-<form action="/" method="get" class="mb-3">
+<form action="/" method="get" class="my-3">
     <!-- Hidden input to pass the tag -->
     <input type="hidden" name="tag" value="test5">
     <label for="search"></label>

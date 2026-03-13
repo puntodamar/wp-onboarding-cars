@@ -6,7 +6,7 @@
 
     <?php wp_head(); ?>
 </head>
-<body>
+<body style="height: 100vh;">
 
 <header>
     <div class="container">
@@ -19,8 +19,8 @@
     </div>
 </header>
 
-<section class="row container-fluid my-3">
-    <div class="col-lg-2">
+<section class="row container-fluid h-100">
+    <div class="col-lg-3" style="background-color: #111;">
         <?php get_search_form(); ?>
         <?php if(is_active_sidebar('page-sidebar')): ?>
             <?php dynamic_sidebar('page-sidebar'); ?>
